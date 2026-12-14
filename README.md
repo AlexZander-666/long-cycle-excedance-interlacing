@@ -1,5 +1,16 @@
 # Interlacing of excedance polynomials with a minimum cycle length
 
+## Paper links and checksum corrections (2026-12-14)
+
+The two Zenodo records below archive Lean software. For the matching papers, use the PDFs at the fixed commits.
+
+| Version | Software DOI | Paper PDF |
+| --- | --- | --- |
+| v1.0.0 | [10.5281/zenodo.24556200](https://doi.org/10.5281/zenodo.24556200) | [Original paper](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/blob/f8fef864286a1bbc59f96484074f28d77b1a027f/paper/main.pdf) |
+| v1.3.0 | [10.5281/zenodo.24575236](https://doi.org/10.5281/zenodo.24575236) | [Cutoff seven](https://github.com/AlexZander-666/long-cycle-excedance-interlacing/blob/84418bbac7f071f49394c9dc297501671e1a2052/cutoff-seven/paper/main.pdf) |
+
+In v1.2.0 and v1.3.0, `verification/SHA256SUMS` has stale entries for `CITATION.cff`, `LICENSE-SCOPE.md` and `README.md`. Download the corrected manifest for [v1.2.0](verification/SHA256SUMS.v1.2.0) or [v1.3.0](verification/SHA256SUMS.v1.3.0). From the root of the matching tag, run `sha256sum --strict -c /path/to/SHA256SUMS.v1.3.0`, substituting the appropriate filename. Each list covers the same 647 paths as its original. The tags and release files are unchanged.
+
 [Nineteen-page cutoff-seven revision](cutoff-seven/paper/main.pdf) lowers the sufficient cutoff-seven threshold for a shared vector of five independent short-cycle weights from $36{,}000{,}000$ to $96$. It gives an independent all-size proof for the hard cutoff. [Proof, exact arithmetic and verification](cutoff-seven/README.md)
 
 The [seventeen-page revision](cutoff-six/paper/main.pdf) treats the hard
